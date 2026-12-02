@@ -3,7 +3,7 @@
   <div class="news-scroll" tabindex="0" role="region" aria-label="Research news, newest first; scroll for older updates">
     <ul class="news-list">
       {% for item in site.data.news %}
-      <li>{% if forloop.index <= 2 %}<span class="news-new">NEW!</span> {% endif %}<time datetime="{{ item.date }}">{{ item.label }}</time>: {{ item.message | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+      <li>{% if forloop.index <= 3 %}<span class="news-new">NEW!</span> {% endif %}<time datetime="{{ item.date }}">{{ item.label }}</time>: {{ item.message | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
       {% endfor %}
     </ul>
   </div>
