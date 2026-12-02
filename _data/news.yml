@@ -1,5 +1,13 @@
 # Newest first. Conference months use official author-notification dates,
 # not the dates of the conference. Keep date precision honest (YYYY or YYYY-MM).
+- date: "2026-11"
+  label: Nov 2026
+  # Official final notification: 30 November 2026 (AoE).
+  # Acceptance confirmed by the author; no paper link until requested.
+  date_source: https://aaai.org/conference/aaai/aaai-27/
+  title: Causal Imitation Learning under Realizable Counterfactual Actions
+  message: 'Our paper “Causal Imitation Learning under Realizable Counterfactual Actions” was accepted at **AAAI 2027**!'
+
 - date: "2026-10"
   label: Oct 2026
   # Month and recognition confirmed by the author from the NeurIPS email.
